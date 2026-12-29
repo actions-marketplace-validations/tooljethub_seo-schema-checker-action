@@ -2,6 +2,24 @@
 
 # SEO & Schema Checker by ToolJet Hub
 
+> **One line:** Catch broken titles, meta, canonicals and JSON-LD schema on your live URLs in CI — free, no API key.
+
+## Quickstart (one line in your workflow)
+
+```yaml
+- uses: tooljethub/seo-schema-checker-action@v1
+  with:
+    urls: https://example.com/
+```
+
+Full inputs and outputs are documented under Usage below.
+
+## Demo
+
+![ToolJet Hub](assets/logo.png)
+
+Run it on any public URL with `workflow_dispatch` and read the pass/fail report in the Actions log.
+
 A free GitHub Action that checks your live URLs for the SEO and structured-data
 basics that quietly break rankings:
 
